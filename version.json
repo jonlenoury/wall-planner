@@ -1,7 +1,7 @@
 {
- "code": 13,
- "name": "1.9.3",
- "file": "WallPlanner-13.apk",
- "sha256": "e64f07ca5a450dec9864401311603e8610210a3506c930818b4f1ab596a645de",
- "notes": "Shows the next diary entry when today is empty, and a wind vane beside the wind speed"
+ "code": 14,
+ "name": "1.10",
+ "file": "WallPlanner-14.apk",
+ "sha256": "30dd4fc7c9c3a5f9efda459d3459943ad4856f6c95e7a69a92938a0351c50544",
+ "notes": "Nearby aircraft along the bottom with a map and flight paths, a detailed weather page behind the weather, and an empty day now shows the next entry with the days ahead filling the space."
 }
