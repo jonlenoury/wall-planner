@@ -1,7 +1,7 @@
 {
- "code": 11,
- "name": "1.9.1",
- "file": "WallPlanner-11.apk",
- "sha256": "3ca5a1718d00f77e56e33f57103fe5c10a81f75011ea6f05e23dbafc35f6e765",
- "notes": "Diary: tries a second way of asking iCloud when it sends nothing, and Settings shows what each calendar gave"
+ "code": 12,
+ "name": "1.9.2",
+ "file": "WallPlanner-12.apk",
+ "sha256": "657b775fc41ab3fac065c7880792cf9b9ba130b4a219b7f0fc63224911055fe2",
+ "notes": "Fixes the empty diary on this tablet: the calendar reader now starts on its older web engine"
 }
