@@ -1,7 +1,7 @@
 {
- "code": 10,
- "name": "1.9",
- "file": "WallPlanner-10.apk",
- "sha256": "b2f00f41d9caa9e9caf70704a1ac08116afebc7393d593da8dc489251729e0a0",
- "notes": "Perth clock, Guernsey tides, battery level, and more of the week ahead when the diary is empty"
+ "code": 11,
+ "name": "1.9.1",
+ "file": "WallPlanner-11.apk",
+ "sha256": "3ca5a1718d00f77e56e33f57103fe5c10a81f75011ea6f05e23dbafc35f6e765",
+ "notes": "Diary: tries a second way of asking iCloud when it sends nothing, and Settings shows what each calendar gave"
 }
