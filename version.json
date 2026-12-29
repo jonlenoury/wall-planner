@@ -1,7 +1,7 @@
 {
- "code": 12,
- "name": "1.9.2",
- "file": "WallPlanner-12.apk",
- "sha256": "657b775fc41ab3fac065c7880792cf9b9ba130b4a219b7f0fc63224911055fe2",
- "notes": "Fixes the empty diary on this tablet: the calendar reader now starts on its older web engine"
+ "code": 13,
+ "name": "1.9.3",
+ "file": "WallPlanner-13.apk",
+ "sha256": "e64f07ca5a450dec9864401311603e8610210a3506c930818b4f1ab596a645de",
+ "notes": "Shows the next diary entry when today is empty, and a wind vane beside the wind speed"
 }
