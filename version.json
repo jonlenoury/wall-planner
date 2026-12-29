@@ -1,7 +1,7 @@
 {
- "code": 9,
- "name": "1.8",
- "file": "WallPlanner-9.apk",
- "sha256": "235768ed42abf1f5397b49d0ad1b34d26cb53dbcafcfffc4f85cc92f36e9c624",
- "notes": "Uses the tablet's own location"
+ "code": 10,
+ "name": "1.9",
+ "file": "WallPlanner-10.apk",
+ "sha256": "b2f00f41d9caa9e9caf70704a1ac08116afebc7393d593da8dc489251729e0a0",
+ "notes": "Perth clock, Guernsey tides, battery level, and more of the week ahead when the diary is empty"
 }
